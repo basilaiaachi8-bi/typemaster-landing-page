@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+body {
+  font-family: "Barlow", sans-serif;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Barlow Condensed", sans-serif;
+}
